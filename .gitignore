@@ -1,0 +1,21 @@
+# Dependencias de Node.js
+node_modules/
+
+# Variables de entorno y secretos locales
+.env
+.env.*
+!.env.example
+
+# Logs y depuración
+logs/
+*.log
+npm-debug.log*
+
+# Cobertura y pruebas
+coverage/
+
+# Archivos del sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
